@@ -15,7 +15,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: cedx/setup-ant@v2
+      - uses: cedx/setup-ant@v3
         with:
           optional-tasks: true
           version: ${{matrix.version}}
