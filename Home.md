@@ -13,6 +13,9 @@ steps:
   - run: ant -version
 ```
 
+> [!NOTE]
+> A sample workflow can be found in this [workflow.yaml](https://github.com/cedx/setup-ant/blob/main/example/workflow.yaml) file.
+
 ## Usage
 - [Inputs](Inputs)
 - [Basic setup](Basic-setup)
