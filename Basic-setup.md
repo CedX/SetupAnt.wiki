@@ -13,6 +13,6 @@ jobs:
       - uses: cedx/setup-ant@v3
         with:
           optional-tasks: true
-          version: 1.10.14
+          version: 1.10.15
       - run: ant -version
 ```
