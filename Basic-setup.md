@@ -10,7 +10,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
-      - uses: cedx/setup-ant@v3
+      - uses: cedx/setup-ant@v4
         with:
           optional-tasks: true
           version: 1.10.15
