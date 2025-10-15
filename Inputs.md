@@ -11,7 +11,8 @@ Allowed values are:
 - a version specification: `<=1`, `>=1.10`, etc.
 
 > [!NOTE]
-> The version constraint follows the syntax and semantics of the [semver](https://www.npmjs.com/package/semver) package.
+> The version constraint uses a very basic syntax and algorithm, but it should suffice in most cases.  
+> If this isn't enough, feel free to open an issue.
 
 ## **optional-tasks**: boolean
 By default, the external libraries required by each of the [optional tasks](https://ant.apache.org/manual/install.html#optionalTasks) are not installed.
