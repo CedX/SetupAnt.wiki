@@ -8,7 +8,7 @@ jobs:
     strategy:
       matrix:
         platform: [ubuntu-latest, windows-latest]
-        version: [1.9.x, latest]
+        version: [<=1.9, latest]
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-java@v5
