@@ -6,7 +6,7 @@ The version constraint of Apache Ant (optional, defaults to `latest`).
 Allowed values are:
 
 - `latest` or `*`: the latest stable release.
-- a loose version number: `1`, `1.10`, etc.
+- a loose version number: `1`, `1.10`, etc. This is equivalent to using the `>=` operator.
 - a strict version number: `=1.0.0`, `=1.10.0`, etc.
 - a version specification: `<=1`, `>=1.10`, etc.
 
