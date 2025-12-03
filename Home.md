@@ -9,7 +9,7 @@ Setup Apache Ant in a workflow:
 
 ```yaml
 steps:
-  - uses: cedx/setup-ant@v5
+  - uses: cedx/setup-ant@v6
   - run: ant -version
 ```
 
