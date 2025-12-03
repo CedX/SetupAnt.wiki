@@ -8,7 +8,7 @@ Allowed values are:
 - `latest` or `*`: the latest stable release.
 - a loose version number: `1`, `1.10`, etc. This is equivalent to using the `>=` operator.
 - a strict version number: `=1.0.0`, `=1.10.0`, etc.
-- a version specification: `<=1`, `>=1.10`, etc.
+- a version specification: `<=1`, `>1.10`, etc.
 
 > [!NOTE]
 > The version constraint uses a very basic [syntax and algorithm](https://github.com/cedx/setup-ant/blob/main/src/Release.cs#L67), but it should suffice in most cases.  
